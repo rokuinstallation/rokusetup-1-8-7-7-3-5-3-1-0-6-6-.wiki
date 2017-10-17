@@ -1,0 +1,22 @@
+Enter ROKU installation code χ ➊ ρ ➑➐➐ π ➌➎➌ τ ➊0̅➏➏ 
+Roku Activation χ ➊ ρ ➑➐➐ π ➌➎➌ τ ➊0̅➏➏
+Roku® Com Link Installation @1̅^8̅7̅7̅ (3̅5̅3̅)1̅0̅6̅6̅
+Roku® Setup +1(877)^^^353>>1066
+>>>>>1***877&&&353_____10̅66 LIVE Tv Streaming Roku® Support
+TCL Roku® Setup {1}^(877)///353==1066
+Roku® TV Support +1~877”353”1066
+Roku® Express @1-877{353}1066
+Roku® Express+ +1ΩΩΩ877ω 353ω1⌀66
+Roku® Streaming Stick® α1β877γ353δ1066
+Roku® Streaming Stick®+ ε1ζ877η353ι1θ66
+Roku® Ultra +++1^877μξ5ξ1⌀66 λ
+NETFLIX® Channels Support ≡1 ≜877 := 353 ≈1066
+HBO® channels Support ∝1 ⊗ 877 ⊗353 ⊗ 1066
+Roku® Live Channels Support ∑ |877 353 | ( )66 
+∑∑1, 877**353”1066 Roku® Com LINK Support
+Roku Troubleshooting +1 (877)&&353^^1066
+Enter Roku Com Link Code +1 ⊗ 877 ⊗353 ⊗ 1066
+PLACING roku code for activation of LIVE TV Streaming @1^877⊗3531⌀66 λ
+roku activation problems1***877∑353_^1066
+Activate ROKU device 1 ⊗ 877 ⊗353 ⊗ 1066
+ROKU Streaming Stick (HDMI) - Port Installation or WiFi Issues + ➊ ➑➐➐ ➌➎➌ ➊0̅➏➏
